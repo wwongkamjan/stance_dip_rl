@@ -1,0 +1,15 @@
+# ── Outputs (checkpoints, caches, eval results) ───────────────────────────
+out/
+
+# ── Large model / data files ──────────────────────────────────────────────
+friction/bert_model/
+friction/peskov_train_messages.json
+
+# ── Python bytecode ───────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Misc ──────────────────────────────────────────────────────────────────
+*.egg-info/
+.DS_Store

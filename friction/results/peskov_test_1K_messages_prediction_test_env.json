@@ -1,0 +1,848 @@
+{
+    "true_positives": [
+        {
+            "text": "You're funny. Why is giving up Sev \"way too dangerous? It's not like me having it gives me access to very much of your territory... it is Russian territory after all. You are already a very powerful country, and if you do as I suggest, moving into Gre and Serbia, you could have nine supply centers. If you give me Sev, I will support you into Bud",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "I'm not exactly sure but France proposed it and I'm rolling with the flow",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "It looks like we've already got ourselves a rat. I've heard rumors of Britain looking to attack me. Correct me if I'm wrong but I'm sure he's roped you in too. While, on the flipside he keeps trying to convince me to attack you alongside him. I think he wants to pit us against each other and use the opportunity to swoop against either or both of us. I think we should knock him out while we have the opportunity",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "To be honest I wouldn't be to worried about Russia. They didn't even move towards you, and after hearing what you said I talked with Austria, and they said they were going to attack Russia, so I don't think there is an alliance there. I would instead invest in capturing english territory, which would give you troops to build in your homeland and defend against Russia if they choose to attack you.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Hey austria. Long time no see. Sorry for the stab earlier. I think we should try to work together to stop france from winning; if we work together we can stop france from getting 3 more centers, and then we will all win in a 3, 4, or 5 way draw when the game is hard-capped at 1910",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Yeah they were being weird earlier. I was talking about countering Russia in Scandinavia and they kept insisting that we needed to deal with you first.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "ok. So how about I won't attack you in Rum, if you don't attack me in gal. does that sound fair?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Germany is asking for support into Moscow.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Hello Russia, I am curious as to whether or not you would be content to split Scandinavia equally between yourself, Germany, and me. Does that prospect interest you?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "If you give me berlin back, I can support you into edi",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Sure, understood.  How about this to fix it: Tys S Tun-Wes, Ion-Tun?  You take back a dot, but we push the position forwards toward Iberia?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "If you surrender Denmark to me, I will help you survive France's push. I am not going to involve myself in this war for either side without immediately tangible benefits. France is a difficult invasion for me, and I've spent a lot of time in the North Sea with no new land.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "I'm thinking you want to move to Tyrolia and support Ruhr to Munich while I swing my fleets back south",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Hey, I'm assuming our alliance is over? I wanted to keep it going but didn't get anything from you.... If you want to I think furthering our alliance would still work, and I could help you fight france and also give u rum back(in exchange for helping me w/ turkey)",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "I also thought I would let you know that I heard from Turkey(who I was talking to about attacking Russia, because we all know how quickly Russia can run away with the game) that they we're planning on attacking you. Because I think Italy is a pretty good player for France to have around, I'm letting you know. I don't know how your relationship with Austria is, but may I suggest a lepanto? Anyways, good luck and have fun!",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Tunis is now undefended, and yes, if you were to promise you'd use the build you got from that center to attack England, I'd be ok with you taking that - I'd focus on the two remaining Italian home centers I've got almost surrounded, and would also promise to stop hitting Marseille soo you could bring your Pie army back home to ensure Burgundy is still more safe in case Russia won't help you and keeps attacking Ruh to get to Bur.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Well I'm getting the same sort of stuff from Russia that you have. They are indicating to me that they will commit south and want to attack you directly with my help. I have told them I'd consider it but know that I am firmly locked in to working together with you. Looks like our neighbours have made the decision for us really which makes it easy right?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "I think we could work together but I definitely need you out of Munich and back to burgundy and then out of burgundy from there",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Would you be willing to support Tyr to venice? In return I will support you into one of italys centers in the future. This move will also get my troop out of  Tyr, which, understandably, you don't like",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 1.0
+        }
+    ],
+    "false_positives": [
+        {
+            "text": "Ok man- this is what I\u2019m gonna propose- if you attack Paris and I take Marseilles- and I mean, what else are you really gonna do with that army?- I will fight like hell to give you two builds during france\u2019s collapse",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 0.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "I thought you would Convoy Holland to Yorkshire and support Belgium from Burgundy. Also, can you please order Mun to Boh to cut support and allow me to hold Vienna while moving Tyrolia to Trieste?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 0.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "Well the feeling is mutual. I wanted to let you know that Austria asked for my help putting pressure on Warsaw. I don't intend to do that, but I recommend you use Silesia to support your Rumanian unit into Galicia. I promise not to interfere with this maneuver if you promise to keep your baltic fleet focused on defending Sweden from England?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 0.0,
+            "predicted_label": 1.0
+        },
+        {
+            "text": "In my view, the fleet going to SC of Spain is a concession to England, but apparently he doesn't see things the same way. I suggest that we demilitarize Western Mediterranean for now. My fleet will go on standby in Lyon to defend Marseilles",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 0.0,
+            "predicted_label": 1.0
+        }
+    ],
+    "false_negatives": [
+        {
+            "text": "Also, seems like there is plenty of risk that Russia could try for Rumania. Why not use Bulg to support Rum, while having Rum and BLS Support Arm to Sev?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Nothing worth telling -- they want me to attack you or Russia of course, but they haven't been too picky about which",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Yeah sounds good! Can you sup me into Sweden? I\u2019ll give you Norway if you do...",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I\u2019m thinking about sending an army over to Piedmont to keep France honest. Do you think that is a good idea or a terrible idea? I just want to avoid a stampede over Germany, and I feel like forcing him to use an army in Marseilles to bounce with me is worth dedicating one army from me. But I don\u2019t want to antagonize I\u2019ve him either. I keep going back and forth about it. What do you think?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I think we should focus on getting your army to Pic this turn, and I can support you to Paris in the Fall.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I really hope you don't betray me as I think that would be bad for both of us in the long run and if we stick together we are basicaly garunteed a win at this point, but if we fight it could escalate and we would destroy eachother",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I'm trying to make an alliance with turkey., so maybe move in on Austria .Germany and me are at war. Germany will fall soon with the pressure from me and France. Feel free to join us in Tyr.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hmm. Any way we can do this without having me go down a unit? If you move to MAO I'm pretty sure you'll get in.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I can\u2019t this turn but I definitely want to work together. Maybe next season we can have a deal- something like if you support me into Bud, I\u2019ll support you into Serbia?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "If you\u2019d like to work with me, all you need to do is leave either Spain or Marseilles open, and tell me which one. I\u2019ll take one build, and the two of us will round the corner.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "If you are interested in retreating to Irish, I would take support to the Channel in Fall if you\u2019ll offer it. Could be interesting.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "interesting idea.  I don't know if I want to come off that aggressive towards him for now.  maybe I support you in?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "More broadly, is there any chance you\u2019d like to form a trio and work with me and Russia long term?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Ok... I believe you. Also, I don't think germany is the most seasoned diplomacy player... he told me he wanted to have an alliance with me, but that I HAD to give him belgium, holland, and denmark in return",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hi turkey. Sorry I haven't been in touch. Actually, I'm interested in working with you. You seem like a pretty good player, and our positions in this game complement each other. We could work on taking out italy, if your interested",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I think A WAR-MOS. It allows me to backfill and on the off chance you do stab me and move to GAL I can bounce WAR in the Autumn then build in WAR, to be frank.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "You can move NAO to Norwegian in Spring, and retreat North to Norway. Then in Fall you cover London with Channel while I support you to Paris.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I'll support you into bud",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hey, I think we can agree that we need to take whatever measures possilble to stop Turkey from getting one more supply center. We just need to last one more year, and I think with some communication it might be possible. Please support me from Burgundy into munich.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Alright, will you be able to provide support to attack sevastopol?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Thanks. I would like you to re-consider my proposal. You have become a very powerful country, and if you decide to turn on Italy, there is nothing they can do between the two of us. Right now Turkey and Russia are standing each other off, and there is no immediate threat from either of them for you. Italy will be easy supply centers. I would of course support you into their territory, provided you return the favor. We could work out more details if your interested",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I honestly don\u2019t know what the heck France is doing to not even take Spain with their first turn one. That seems like a pretty obvious move. I would like Sweden for another supply center. You can take Norway. I may need to protect my southern flank more from Turkey who could cause problems.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Italy is starting to be squirrely with me. Can we avoid the bounce in Galicia? I want to get that unit moving to Vienna.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Okay. Should I support Pic to Bre?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Basically, I am getting a bit of an ultimatum from my friends in the east, and I would like to arrange for a feint in your direction this turn, to set up an attack on Austria, but I want to share it with you first.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "What do you think about E/I/R as a trio?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Or I could move my fleet into Liverpool and use Gas to support Bre. I\u2019m happy either way.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hey Germany. What are you thinking about an alliance? We can't wait forever... also what about Belgium? I'm assuming we both want it, and a bounce would not be good, as it would mean nothing for both of us.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I want to communicate with you, because there are 3 centers up for grabs here, and 3 units to get them. Now, if we bounce, it's mutually bad. But if we can communicate, we can end up getting all of them. Because I REALLY don't want to see a strong russia, and I think they are an easy target for england, I would really like to attack them. I'm planning on moving to Nwy and BAR, and offering you both Holland AND Belgium, as long as you don't move to denmark this turn.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Ah right okay. Well, do let me know if there's anything I can do to help? Esp. if you're willing to support me into Denmark this year, and then I could support you into Sweden in the fall?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "So you think I should move to nwy? And do you think I should arrange a bounce or use it to stab. I don't really want to attack England",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "temporary non-aggression, but limited other discussion",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "If you want to contain Russia I am willing to support you into rum if you want to wait that\u2019s ok too",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "More than expects: they\u2019re already explicitly asking for Ser-Tri to cut that support",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I can support you into Rum here if you want.  I'm holding my northern line so don't bother taking it out.  However it may benefit you to move against T here",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "France and Italy are probably not working together after last year's stab. But France has asked me if there's anything I want Pic to help with. So depending on your plans I *may* be able to push some help your way. I feel like Italy's 10 units kind of speak for themselves, so even though you and F have had your differences there's a good chance F will want to help you/us as the underdogs",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "She wanted me to support her direct from Paris to Brest, but I convinced her that you would likely fear a forced disband, so you were likely to try to keep me out of Gascony (thus Par S Spa - Gas).",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Why don\u2019t I support you into Gal?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hello Turkey. We share natural enemies in Russia and Italy, so I'm interested in a partnership between the two of us.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Well, I have been honest with both you and France. You told me that I need to promise you a set of things in order to take the Channel. I felt like it was more than I could be sure of doing, so I am not entering the Channel. I won\u2019t go there without your permission.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hang on this is good: we're gonna see what his real priorities are! He wanted me to cut support from Boh, and I refused.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "You've shut yourself out of most of your expansion opportunities except for Germany, but I can lend an assisting hand if you take him on",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Sure, a strong England is always a threat to me, so I'd be happy to help annoy them in the North Sea/Scandinavia",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Of course. He\u2019s trying to convince me to take Belgium with his support. I don\u2019t think it\u2019s wise for us to not work together right now. The threat of England and Russia is too great. I\u2019m still committed to this partnership so long as you are.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hey England. Can we agree it\u2019s time to put a hold on Turkey, as they are 3 away from getting the solo... we should collaborate/support each other, as it is clear neither of us will be eliminated (sending this message to everyone)",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hey, I think we can agree that we need to take whatever measures possilble to stop Turkey from getting one more supply center. We just need to last one more year, and I think with some communication it might be possible. Do whatever it takes to stop turkey",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I can move on Picardy, but only if you move on Belgium.  I think Germany is going for him, so now\u2019s your chance to get a slice of France while the getting is good.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hey Russia . Can we agree it\u2019s time to put a hold on Turkey, as they are 3 away from getting the solo... we should collaborate/support each other, as it is clear neither of us will be eliminated (sending this message to everyone)",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "DO NOT DISCUSS PLANS WITH GERMANY THIS TURN. Seems very clear that she\u2019s coming for you based on the build and the French disband. I don\u2019t think we help ourselves by speaking with her. Let\u2019s just get you into Paris, secure North Sea, and get moving.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Cool. Any chance you\u2019d like to team up with me and England?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "As I've said before, typically use it control Belgium and make sure that England isn't able to convoy an army onto our lands.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Well... tbh I am mostly going to be holding this phase. I'm going to Munich though, and if you relieve pressure on me I can continue south and support you there.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "You and I are the big players here, and Italy asked me to do the same",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Hi, I am willing to work with you, at least in the intel sharing part. I would be happy if we split Rum and Gre in a way that steers us away from each other.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I appreciate you bringing up concerns: I would definitely be interested in a two-way win. It might be comforting to know that the supply center gap is absolutely temporary as Italy and Austria will work together to push me out of both Rome and Naples (not to mention, the fact that it ties up 4-5 of my units just to the Italian front). That on top of getting you a build this year should even things out, if not put things in your favor.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "If I succeed in pushing you forward out if Ion,   and you\u2019re in Apu and Italy is in Nap, we can actually convoy to Nap with support from Apu unless Tun goes to Tys, but in that case Tunis would be open.  Would you want Gre to be the convoy, or could I convoy from Bul?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "If you agree to attacking france, I would be willing to let you have Holland AND Belgium. I would launch a full-on russia attack, with Yorkshire to Norway, and Nwg to Bar. Denmark would be left empty for that year and then you or me (depending on the situation) could get it in 1902. What do you think?",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "LOL nice try France. If your going to try to persuade me that taking two of my centers isn't betraying me, then I don't know what too say. And why in the world would you need Austria to work with you against turkey? You're overrunning the map, and turkey is probably the least of your concern right now. If you didn't want this too be a betrayal, you could have told me and worked something out beforehand. And yes, I have a build(s) on my hand, but unless you actually do as you say, and move out of my centers, I won't really have a chance for winning. I could have gotten you in Denmark, and although I considered it I didn't.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "I would not and have not said you are plotting against her. She floated the \u201cwork with France thing,\u201d and I suggested that she should really take Paris now while she can.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Congrats on your progress into France! Looks like you have as good a shot on paris as England or France! With England sailing back North I wanted to ask you to reconsider your allegiances. Since I predicted your stab into my territory, I suggest we get back on good terms vs you continuing your attack (which will be a lot less fruitful without your control of Lvn).  We would make a good team with you going Northwest and me going southwest.",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        },
+        {
+            "text": "Given my communication with them they probably just want us to fight so that they can take Scandinavia/Belgium for themselves",
+            "features": [
+                -0.27863394802077496,
+                -0.2744648052124558,
+                -0.26989744708597413
+            ],
+            "true_label": 1.0,
+            "predicted_label": 0.0
+        }
+    ]
+}
