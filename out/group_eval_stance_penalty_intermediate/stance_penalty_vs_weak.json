@@ -1,0 +1,199 @@
+{
+  "focal_kind": "stance_penalty",
+  "focal_power": "FRANCE",
+  "group_kinds": [
+    "random"
+  ],
+  "opp_assignment": {
+    "AUSTRIA": "random",
+    "ENGLAND": "random",
+    "GERMANY": "random",
+    "ITALY": "random",
+    "RUSSIA": "random",
+    "TURKEY": "random"
+  },
+  "n_games": 3,
+  "mean_sos": 0.7901750742404546,
+  "mean_centers": 16.333333333333332,
+  "win_rate": 0.3333333333333333,
+  "games": [
+    {
+      "centers": {
+        "AUSTRIA": [
+          "WAR",
+          "VEN",
+          "VIE",
+          "TRI",
+          "BUD"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LVP"
+        ],
+        "FRANCE": [
+          "LON",
+          "BEL",
+          "HOL",
+          "BRE",
+          "KIE",
+          "SWE",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR",
+          "MUN",
+          "TUN"
+        ],
+        "GERMANY": [
+          "BER"
+        ],
+        "ITALY": [
+          "NAP",
+          "ROM"
+        ],
+        "RUSSIA": [
+          "STP",
+          "MOS",
+          "BUL"
+        ],
+        "TURKEY": [
+          "SEV",
+          "RUM",
+          "GRE",
+          "ANK",
+          "SMY",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.11210762331838565,
+        "ENGLAND": 0.017937219730941704,
+        "FRANCE": 0.6457399103139013,
+        "GERMANY": 0.004484304932735426,
+        "ITALY": 0.017937219730941704,
+        "RUSSIA": 0.04035874439461883,
+        "TURKEY": 0.16143497757847533
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "RUM",
+          "BUD"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "LVP"
+        ],
+        "FRANCE": [
+          "BEL",
+          "DEN",
+          "HOL",
+          "NWY",
+          "BRE",
+          "KIE",
+          "STP",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR",
+          "MUN",
+          "BER",
+          "TUN",
+          "ROM",
+          "VIE"
+        ],
+        "GERMANY": [],
+        "ITALY": [
+          "NAP",
+          "VEN",
+          "TRI"
+        ],
+        "RUSSIA": [
+          "MOS",
+          "WAR"
+        ],
+        "TURKEY": [
+          "SEV",
+          "ANK",
+          "SMY",
+          "BUL",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.013029315960912053,
+        "ENGLAND": 0.029315960912052116,
+        "FRANCE": 0.8338762214983714,
+        "GERMANY": 0.0,
+        "ITALY": 0.029315960912052116,
+        "RUSSIA": 0.013029315960912053,
+        "TURKEY": 0.08143322475570032
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "VIE",
+          "TRI",
+          "BUD"
+        ],
+        "ENGLAND": [],
+        "FRANCE": [
+          "EDI",
+          "LON",
+          "LVP",
+          "BEL",
+          "DEN",
+          "HOL",
+          "NWY",
+          "BRE",
+          "KIE",
+          "SWE",
+          "STP",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR",
+          "MUN",
+          "BER",
+          "WAR",
+          "NAP",
+          "ROM",
+          "VEN"
+        ],
+        "GERMANY": [],
+        "ITALY": [],
+        "RUSSIA": [
+          "MOS",
+          "SEV",
+          "RUM"
+        ],
+        "TURKEY": [
+          "GRE",
+          "SER",
+          "ANK",
+          "SMY",
+          "BUL",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.01818181818181818,
+        "ENGLAND": 0.0,
+        "FRANCE": 0.8909090909090909,
+        "GERMANY": 0.0,
+        "ITALY": 0.0,
+        "RUSSIA": 0.01818181818181818,
+        "TURKEY": 0.07272727272727272
+      },
+      "phases": 15,
+      "winner": "FRANCE"
+    }
+  ]
+}

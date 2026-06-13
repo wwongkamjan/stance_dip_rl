@@ -1,0 +1,210 @@
+{
+  "focal_kind": "static_ally",
+  "focal_power": "FRANCE",
+  "group_kinds": [
+    "cicero"
+  ],
+  "opp_assignment": {
+    "AUSTRIA": "cicero",
+    "ENGLAND": "cicero",
+    "GERMANY": "cicero",
+    "ITALY": "cicero",
+    "RUSSIA": "cicero",
+    "TURKEY": "cicero"
+  },
+  "n_games": 3,
+  "mean_sos": 0.24114237398639013,
+  "mean_centers": 6.666666666666667,
+  "win_rate": 0.0,
+  "games": [
+    {
+      "centers": {
+        "AUSTRIA": [
+          "VIE",
+          "TRI",
+          "RUM",
+          "GRE",
+          "BUD",
+          "SER",
+          "BUL"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "NWY",
+          "SWE"
+        ],
+        "FRANCE": [
+          "LVP",
+          "BEL",
+          "BRE",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR"
+        ],
+        "GERMANY": [
+          "DEN",
+          "HOL",
+          "KIE",
+          "MUN",
+          "BER"
+        ],
+        "ITALY": [
+          "TUN",
+          "NAP",
+          "ROM",
+          "VEN",
+          "SMY"
+        ],
+        "RUSSIA": [
+          "STP",
+          "MOS",
+          "WAR",
+          "SEV"
+        ],
+        "TURKEY": [
+          "ANK",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.266304347826087,
+        "ENGLAND": 0.08695652173913043,
+        "FRANCE": 0.266304347826087,
+        "GERMANY": 0.1358695652173913,
+        "ITALY": 0.1358695652173913,
+        "RUSSIA": 0.08695652173913043,
+        "TURKEY": 0.021739130434782608
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "VIE",
+          "TRI",
+          "SER"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "LVP",
+          "STP",
+          "MOS"
+        ],
+        "FRANCE": [
+          "BEL",
+          "BRE",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR"
+        ],
+        "GERMANY": [
+          "DEN",
+          "HOL",
+          "NWY",
+          "KIE",
+          "SWE",
+          "MUN",
+          "BER"
+        ],
+        "ITALY": [
+          "TUN",
+          "NAP",
+          "ROM",
+          "VEN",
+          "GRE"
+        ],
+        "RUSSIA": [
+          "WAR",
+          "SEV",
+          "RUM",
+          "BUD"
+        ],
+        "TURKEY": [
+          "ANK",
+          "SMY",
+          "BUL",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.05113636363636364,
+        "ENGLAND": 0.14204545454545456,
+        "FRANCE": 0.20454545454545456,
+        "GERMANY": 0.2784090909090909,
+        "ITALY": 0.14204545454545456,
+        "RUSSIA": 0.09090909090909091,
+        "TURKEY": 0.09090909090909091
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "TRI",
+          "GRE",
+          "BUD",
+          "SER",
+          "BUL"
+        ],
+        "ENGLAND": [
+          "EDI"
+        ],
+        "FRANCE": [
+          "LON",
+          "LVP",
+          "BRE",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR"
+        ],
+        "GERMANY": [
+          "BEL",
+          "DEN",
+          "HOL",
+          "KIE",
+          "MUN",
+          "BER"
+        ],
+        "ITALY": [
+          "TUN",
+          "NAP",
+          "ROM",
+          "VEN",
+          "VIE"
+        ],
+        "RUSSIA": [
+          "NWY",
+          "SWE",
+          "STP",
+          "MOS",
+          "WAR",
+          "SEV",
+          "RUM"
+        ],
+        "TURKEY": [
+          "ANK",
+          "SMY",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.12886597938144329,
+        "ENGLAND": 0.005154639175257732,
+        "FRANCE": 0.25257731958762886,
+        "GERMANY": 0.18556701030927836,
+        "ITALY": 0.12886597938144329,
+        "RUSSIA": 0.25257731958762886,
+        "TURKEY": 0.04639175257731959
+      },
+      "phases": 15,
+      "winner": null
+    }
+  ]
+}

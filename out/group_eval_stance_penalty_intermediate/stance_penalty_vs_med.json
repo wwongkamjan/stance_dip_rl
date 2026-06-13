@@ -1,0 +1,211 @@
+{
+  "focal_kind": "stance_penalty",
+  "focal_power": "FRANCE",
+  "group_kinds": [
+    "searchbot",
+    "diplodocus_high"
+  ],
+  "opp_assignment": {
+    "AUSTRIA": "searchbot",
+    "ENGLAND": "diplodocus_high",
+    "GERMANY": "searchbot",
+    "ITALY": "diplodocus_high",
+    "RUSSIA": "searchbot",
+    "TURKEY": "diplodocus_high"
+  },
+  "n_games": 3,
+  "mean_sos": 0.202416673161354,
+  "mean_centers": 6.0,
+  "win_rate": 0.0,
+  "games": [
+    {
+      "centers": {
+        "AUSTRIA": [
+          "VIE",
+          "TRI",
+          "RUM",
+          "BUD",
+          "SER"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "LVP",
+          "DEN",
+          "NWY"
+        ],
+        "FRANCE": [
+          "BRE",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR"
+        ],
+        "GERMANY": [
+          "BEL",
+          "HOL",
+          "KIE",
+          "SWE",
+          "MUN",
+          "BER"
+        ],
+        "ITALY": [
+          "TUN",
+          "NAP",
+          "ROM",
+          "VEN",
+          "GRE"
+        ],
+        "RUSSIA": [
+          "STP",
+          "MOS",
+          "WAR",
+          "SEV"
+        ],
+        "TURKEY": [
+          "ANK",
+          "SMY",
+          "BUL",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.1488095238095238,
+        "ENGLAND": 0.1488095238095238,
+        "FRANCE": 0.1488095238095238,
+        "GERMANY": 0.21428571428571427,
+        "ITALY": 0.1488095238095238,
+        "RUSSIA": 0.09523809523809523,
+        "TURKEY": 0.09523809523809523
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "VEN",
+          "GRE",
+          "BUL",
+          "CON"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "LVP",
+          "NWY",
+          "STP"
+        ],
+        "FRANCE": [
+          "BEL",
+          "BRE",
+          "PAR",
+          "POR",
+          "SPA",
+          "MAR"
+        ],
+        "GERMANY": [
+          "DEN",
+          "HOL",
+          "KIE",
+          "SWE",
+          "MUN",
+          "BER"
+        ],
+        "ITALY": [
+          "TUN",
+          "NAP",
+          "ROM",
+          "TRI"
+        ],
+        "RUSSIA": [
+          "MOS",
+          "WAR",
+          "SEV",
+          "VIE",
+          "RUM",
+          "BUD",
+          "SER"
+        ],
+        "TURKEY": [
+          "ANK",
+          "SMY"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.08791208791208792,
+        "ENGLAND": 0.13736263736263737,
+        "FRANCE": 0.1978021978021978,
+        "GERMANY": 0.1978021978021978,
+        "ITALY": 0.08791208791208792,
+        "RUSSIA": 0.2692307692307692,
+        "TURKEY": 0.02197802197802198
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "VIE",
+          "TRI",
+          "RUM",
+          "GRE",
+          "BUD",
+          "SER",
+          "BUL"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LVP"
+        ],
+        "FRANCE": [
+          "LON",
+          "BEL",
+          "BRE",
+          "KIE",
+          "PAR",
+          "POR",
+          "BER"
+        ],
+        "GERMANY": [
+          "DEN",
+          "HOL",
+          "NWY",
+          "SWE",
+          "MUN"
+        ],
+        "ITALY": [
+          "SPA",
+          "MAR",
+          "TUN",
+          "NAP",
+          "ROM",
+          "VEN"
+        ],
+        "RUSSIA": [
+          "STP",
+          "MOS",
+          "WAR",
+          "SEV"
+        ],
+        "TURKEY": [
+          "ANK",
+          "SMY",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.26063829787234044,
+        "ENGLAND": 0.02127659574468085,
+        "FRANCE": 0.26063829787234044,
+        "GERMANY": 0.13297872340425532,
+        "ITALY": 0.19148936170212766,
+        "RUSSIA": 0.0851063829787234,
+        "TURKEY": 0.047872340425531915
+      },
+      "phases": 15,
+      "winner": null
+    }
+  ]
+}

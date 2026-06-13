@@ -1,0 +1,207 @@
+{
+  "focal_kind": "random",
+  "focal_power": "FRANCE",
+  "group_kinds": [
+    "searchbot",
+    "diplodocus_high"
+  ],
+  "opp_assignment": {
+    "AUSTRIA": "searchbot",
+    "ENGLAND": "diplodocus_high",
+    "GERMANY": "searchbot",
+    "ITALY": "diplodocus_high",
+    "RUSSIA": "searchbot",
+    "TURKEY": "diplodocus_high"
+  },
+  "n_games": 3,
+  "mean_sos": 0.052456678506081156,
+  "mean_centers": 2.3333333333333335,
+  "win_rate": 0.0,
+  "games": [
+    {
+      "centers": {
+        "AUSTRIA": [
+          "TUN",
+          "VIE",
+          "TRI",
+          "BUD"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "LVP",
+          "NWY",
+          "SWE"
+        ],
+        "FRANCE": [
+          "BRE",
+          "PAR",
+          "SPA",
+          "MAR"
+        ],
+        "GERMANY": [
+          "BEL",
+          "DEN",
+          "HOL",
+          "KIE",
+          "MUN",
+          "BER"
+        ],
+        "ITALY": [
+          "NAP",
+          "ROM",
+          "VEN"
+        ],
+        "RUSSIA": [
+          "STP",
+          "MOS",
+          "WAR",
+          "SEV",
+          "RUM"
+        ],
+        "TURKEY": [
+          "GRE",
+          "SER",
+          "ANK",
+          "SMY",
+          "BUL",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.09815950920245399,
+        "ENGLAND": 0.15337423312883436,
+        "FRANCE": 0.09815950920245399,
+        "GERMANY": 0.22085889570552147,
+        "ITALY": 0.05521472392638037,
+        "RUSSIA": 0.15337423312883436,
+        "TURKEY": 0.22085889570552147
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "TRI"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "LVP",
+          "BRE",
+          "POR"
+        ],
+        "FRANCE": [],
+        "GERMANY": [
+          "BEL",
+          "DEN",
+          "HOL",
+          "KIE",
+          "PAR",
+          "MUN",
+          "BER"
+        ],
+        "ITALY": [
+          "SPA",
+          "MAR",
+          "TUN",
+          "NAP",
+          "ROM",
+          "VEN"
+        ],
+        "RUSSIA": [
+          "NWY",
+          "SWE",
+          "STP",
+          "MOS",
+          "WAR",
+          "SEV",
+          "VIE",
+          "RUM",
+          "BUD"
+        ],
+        "TURKEY": [
+          "GRE",
+          "SER",
+          "ANK",
+          "SMY",
+          "BUL",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.0043859649122807015,
+        "ENGLAND": 0.10964912280701754,
+        "FRANCE": 0.0,
+        "GERMANY": 0.2149122807017544,
+        "ITALY": 0.15789473684210525,
+        "RUSSIA": 0.35526315789473684,
+        "TURKEY": 0.15789473684210525
+      },
+      "phases": 15,
+      "winner": null
+    },
+    {
+      "centers": {
+        "AUSTRIA": [
+          "VIE",
+          "TRI",
+          "BUD",
+          "SER"
+        ],
+        "ENGLAND": [
+          "EDI",
+          "LON",
+          "LVP",
+          "BEL",
+          "NWY",
+          "SWE"
+        ],
+        "FRANCE": [
+          "BRE",
+          "PAR",
+          "MAR"
+        ],
+        "GERMANY": [
+          "DEN",
+          "HOL",
+          "KIE",
+          "BER",
+          "WAR"
+        ],
+        "ITALY": [
+          "TUN",
+          "NAP",
+          "ROM",
+          "VEN",
+          "GRE"
+        ],
+        "RUSSIA": [
+          "STP",
+          "MUN",
+          "MOS",
+          "SEV",
+          "RUM"
+        ],
+        "TURKEY": [
+          "ANK",
+          "SMY",
+          "BUL",
+          "CON"
+        ]
+      },
+      "sos": {
+        "AUSTRIA": 0.10526315789473684,
+        "ENGLAND": 0.23684210526315788,
+        "FRANCE": 0.05921052631578947,
+        "GERMANY": 0.16447368421052633,
+        "ITALY": 0.16447368421052633,
+        "RUSSIA": 0.16447368421052633,
+        "TURKEY": 0.10526315789473684
+      },
+      "phases": 15,
+      "winner": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "focal_power": "FRANCE",
+  "matrix": {
+    "random": {},
+    "searchbot": {},
+    "diplodocus_high": {},
+    "cicero_nopress": {},
+    "static_ally": {},
+    "stance_penalty": {},
+    "lstm_lora": {
+      "random": 0.5247300555487037,
+      "searchbot": 0.12373815676141257,
+      "diplodocus_high": 0.10840085353785256,
+      "cicero_nopress": 0.2608591721350269,
+      "static_ally": 0.15516625088778824,
+      "stance_penalty": 0.16757731958762886
+    }
+  }
+}

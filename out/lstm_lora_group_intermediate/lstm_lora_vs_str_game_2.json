@@ -1,0 +1,63 @@
+{
+  "centers": {
+    "AUSTRIA": [
+      "VIE",
+      "TRI",
+      "RUM",
+      "GRE",
+      "BUD",
+      "SER"
+    ],
+    "ENGLAND": [
+      "EDI",
+      "LON",
+      "LVP",
+      "NWY"
+    ],
+    "FRANCE": [
+      "BEL",
+      "BRE",
+      "PAR",
+      "POR",
+      "SPA",
+      "MAR"
+    ],
+    "GERMANY": [
+      "DEN",
+      "HOL",
+      "KIE",
+      "MUN",
+      "BER"
+    ],
+    "ITALY": [
+      "TUN",
+      "NAP",
+      "ROM",
+      "VEN"
+    ],
+    "RUSSIA": [
+      "SWE",
+      "STP",
+      "MOS",
+      "WAR",
+      "SEV",
+      "ANK"
+    ],
+    "TURKEY": [
+      "SMY",
+      "BUL",
+      "CON"
+    ]
+  },
+  "sos": {
+    "AUSTRIA": 0.20689655172413793,
+    "ENGLAND": 0.09195402298850575,
+    "FRANCE": 0.20689655172413793,
+    "GERMANY": 0.14367816091954022,
+    "ITALY": 0.09195402298850575,
+    "RUSSIA": 0.20689655172413793,
+    "TURKEY": 0.05172413793103448
+  },
+  "phases": 15,
+  "winner": null
+}
