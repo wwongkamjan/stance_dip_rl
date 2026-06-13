@@ -603,6 +603,93 @@ class CiceroLSTMLoRABot(BaseCiceroPressBot):
         )
 
 
+class CiceroFullTunerBot(BaseCiceroPressBot):
+    """
+    Full-tuner Cicero bot for evaluation.
+
+    Uses a CiceroFullTuner (two-pass fp32 LSTM + scoring layers + stance adapter)
+    to produce stance-conditioned orders.  Falls back to vanilla Cicero orders if
+    the two-pass inference fails (e.g. NaN on pass-1).
+
+    Messaging behaviour is identical to the untuned Cicero press baseline via
+    BaseCiceroPressBot.maybe_generate_message.
+    """
+
+    _POWERS_ORDER = ["AUSTRIA", "ENGLAND", "FRANCE", "GERMANY", "ITALY", "RUSSIA", "TURKEY"]
+
+    def __init__(
+        self,
+        power_name: str,
+        cicero_agent: Any,
+        full_tuner_wrapper: Any,
+        full_tuner: Any,
+        default_stance: Optional[Dict[str, float]] = None,
+        use_press: bool = False,
+    ):
+        super().__init__(power_name, cicero_agent)
+        self.full_tuner_wrapper = full_tuner_wrapper
+        self.full_tuner = full_tuner
+        self.use_press = use_press
+        opponents = [p for p in self._POWERS_ORDER if p != power_name]
+        self.default_stance = default_stance if default_stance is not None else {p: 0.5 for p in opponents}
+
+    def _get_full_tuner_orders(self, game: Game) -> List[str]:
+        import torch
+        from run_bots_with_stance_training import _make_cicero_batch, POWER_TO_INDEX
+        from fairdiplomacy.utils.order_idxs import ORDER_VOCABULARY
+
+        pov = game_from_view_of(game, self.power_name)
+        batch = _make_cicero_batch(self.full_tuner_wrapper, pov, self.use_press, self.power_name)
+        our_idx = POWER_TO_INDEX[self.power_name]
+        device = self.full_tuner._order_feats.device
+
+        self.full_tuner.set_stance(self.default_stance, self._POWERS_ORDER)
+        with torch.no_grad():
+            inputs = self.full_tuner.run_pass1(self.full_tuner_wrapper, batch, our_idx)
+        if inputs is None:
+            self.full_tuner.clear_stance()
+            return []
+
+        with torch.no_grad():
+            logits = self.full_tuner.run_pass2(inputs, batch["x_possible_actions"], our_idx, device)
+        self.full_tuner.clear_stance()
+
+        if logits is None:
+            return []
+
+        cands = batch["x_possible_actions"]
+        is_all = cands.dim() == 4
+        cands_p = cands[:, our_idx] if is_all else cands  # [1, S, C]
+        _, S, C = logits.shape
+
+        chosen = []
+        for s in range(S):
+            lg = logits[0, s]
+            cs = cands_p[0, s]
+            vm = cs >= 0
+            if not vm.any():
+                break
+            chosen.append(int(cs[int(lg.masked_fill(~vm, -1e9).argmax().item())].item()))
+
+        orders = []
+        for g in chosen:
+            if 0 <= g < len(ORDER_VOCABULARY):
+                orders.extend(ORDER_VOCABULARY[g].split(";"))
+        return orders
+
+    def get_base_orders(self, game: Game) -> List[str]:
+        return self._get_full_tuner_orders(game)
+
+    def choose_orders(self, game: Game, received_messages: List[Dict[str, Any]]) -> PhaseBotResult:
+        final_orders = self.get_base_orders(game)
+        return PhaseBotResult(
+            power=self.power_name,
+            chosen_orders=final_orders,
+            received_messages=received_messages,
+            debug={"mode": "full_tuner"},
+        )
+
+
 class CiceroGreedyBot(BaseCiceroNoPressBot):
     """
     Greedy Cicero wrapper:

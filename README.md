@@ -690,3 +690,173 @@ Training logs (per-episode supply-centre counts, policy loss, value loss) are wr
 ```
 out/stance_train/<exp_name>.json
 ```
+
+---
+
+## Trained Checkpoints
+
+All paths below are **host paths** under `$WORK/friction_cicero/fairdiplomacy_external/`. Inside the container they are under `/diplomacy_cicero/fairdiplomacy_external/`.
+
+### SL pre-trained μ^hi (Step 1)
+
+| Model version | Checkpoint | Training command |
+|---|---|---|
+| `v4_cicero_text` | `out/stance_train/SL/v4_cicero_text/sl_policy.pt` | `MODEL_VERSION=v4_cicero_text sbatch scripts/sbatch_sl_train.sh` |
+| `v5_convokit_no_AMR` | `out/stance_train/SL/v5_convokit_no_AMR/sl_policy.pt` | `MODEL_VERSION=v5_convokit_no_AMR sbatch scripts/sbatch_sl_train.sh` |
+| `v5_convokit` | `out/stance_train/SL/v5_convokit/sl_policy.pt` | `MODEL_VERSION=v5_convokit sbatch scripts/sbatch_sl_train.sh` |
+
+ConvokitPipeline (required for `v5_convokit*` RL training):
+- `out/stance_train/SL/v5_convokit_no_AMR/v5_pipeline.pkl`
+- `out/stance_train/SL/v5_convokit/v5_pipeline.pkl`
+
+### SL fine-tuned μ^lo LSTM adapters (Step 2)
+
+| Adapter | Checkpoint | Best checkpoint | Training command |
+|---|---|---|---|
+| `CiceroFullTuner` (~2M params) | `out/stance_train/lstm_full_tuner.pt` | `out/stance_train/lstm_full_tuner_best.pt` | `ADAPTER_TYPE=full_tuner sbatch scripts/sbatch_sl_finetune_adapter.sh` |
+| `CiceroLSTMTuner` (~6K params) | `out/stance_train/lstm_tuner.pt` | `out/stance_train/lstm_tuner_best.pt` | `ADAPTER_TYPE=tuner sbatch scripts/sbatch_sl_finetune_adapter.sh` |
+| `StanceLSTMAdapter` (~300 params) | `out/stance_train/lstm_adapter.pt` | `out/stance_train/lstm_adapter_best.pt` | `ADAPTER_TYPE=adapter sbatch scripts/sbatch_sl_finetune_adapter.sh` |
+
+### RL fine-tuned checkpoints (Step 3)
+
+All runs use `MODEL_VERSION=v5_convokit_no_AMR`, `STAGE=5`. `_best.pt` = highest mean SoS episode. `n_eps` = number of completed training episodes. Mean SoS and best SoS are the focal-power SoS share averaged over the game (1/7 ≈ 14.3% is equilibrium).
+
+**μ^hi only (frozen Cicero μ^lo, no adapter)**
+
+| Experiment | Powers | Goal interval | n_eps | Last-5 mean SoS | Best SoS | Checkpoint | Training command |
+|---|---|---|---|---|---|---|---|
+| `fullexp5-press-v5_convokit_no_AMR` | FRANCE | 2 | 50 | 0.183 | **0.494** | `RL_v5_convokit_no_AMR/fullexp5-press-v5_convokit_no_AMR_best.pt` | `STAGE=5 MODEL_VERSION=v5_convokit_no_AMR sbatch scripts/sbatch_stance_train.sh` |
+| `fullexp5-press-v5_convokit_no_AMR_c1` | FRANCE | 1 | 48 | 0.137 | 0.401 | `RL_v5_convokit_no_AMR/fullexp5-press-v5_convokit_no_AMR_c1_best.pt` | `STAGE=5 MODEL_VERSION=v5_convokit_no_AMR GOAL_INTERVAL=1 sbatch scripts/sbatch_stance_train.sh` |
+| `fullexp5-press-v5_convokit_no_AMR-3p` | FRA+ENG+GER | 2 | 50 | 0.148 | 0.231 | `RL_v5_convokit_no_AMR/fullexp5-press-v5_convokit_no_AMR-3p_best.pt` | `STAGE=5 MODEL_VERSION=v5_convokit_no_AMR sbatch scripts/sbatch_stance_train.sh` (3-power default) |
+| `fullexp5-press-v5_convokit_no_AMR-3p_c1` | FRA+ENG+GER | 1 | 50 | 0.159 | 0.244 | `RL_v5_convokit_no_AMR/fullexp5-press-v5_convokit_no_AMR-3p_c1_best.pt` | `STAGE=5 MODEL_VERSION=v5_convokit_no_AMR GOAL_INTERVAL=1 sbatch scripts/sbatch_stance_train.sh` |
+
+**μ^hi + fine-tuned MLP reranker (μ^lo = `--fine_tune_lo`)**
+
+| Experiment | Powers | n_eps | Last-5 mean SoS | Best SoS | Checkpoint |
+|---|---|---|---|---|---|
+| `fullexp5-...-fine_tune_lo` | FRANCE | 21 | 0.106 | 0.260 | `RL_.../fullexp5-press-v5_convokit_no_AMR-fine_tune_lo_best.pt` |
+| `fullexp5-...-fine_tune_lo_c1` | FRANCE | 22 | 0.076 | 0.413 | `RL_.../fullexp5-press-v5_convokit_no_AMR-fine_tune_lo_c1_best.pt` |
+| `fullexp5-...-fine_tune_lo-3p` | FRA+ENG+GER | 28 | 0.188 | 0.265 | `RL_.../fullexp5-press-v5_convokit_no_AMR-fine_tune_lo-3p_best.pt` |
+
+Training command:
+```bash
+STAGE=5 MODEL_VERSION=v5_convokit_no_AMR \
+  sbatch scripts/sbatch_stance_train.sh
+# add --fine_tune_lo inside the script, or set via EXP_NAME override
+```
+
+**μ^hi + LoRA adapter (μ^lo = `CiceroLSTMTuner`)**
+
+| Experiment | Powers | n_eps | Last-5 mean SoS | Best SoS | μ^hi checkpoint | μ^lo (LoRA) checkpoint |
+|---|---|---|---|---|---|---|
+| `fullexp5-...-lora-ft_lora` | FRANCE | 44 | 0.076 | **0.507** | `...-lora-ft_lora_best.pt` | `...-lora-ft_lora_lora.pt` |
+| `fullexp5-...-lora-ft_lora_c1` | FRANCE | 37 | 0.225 | 0.362 | `...-lora-ft_lora_c1_best.pt` | `...-lora-ft_lora_c1_lora.pt` |
+| `fullexp5-...-lora-ft_lora-3p` | FRA+ENG+GER | 44 | 0.161 | 0.247 | `...-lora-ft_lora-3p_best.pt` | `...-lora-ft_lora-3p_lora.pt` |
+
+Training command:
+```bash
+LSTM_LORA_PATH=fairdiplomacy_external/out/stance_train/lstm_tuner_best.pt \
+FINE_TUNE_LORA=1 MODEL_VERSION=v5_convokit_no_AMR STAGE=5 \
+  sbatch scripts/sbatch_stance_train.sh
+```
+
+**μ^hi + CiceroFullTuner (μ^lo = `--fine_tune_lstm_full`)**
+
+| Experiment | Powers | n_eps | Last-5 mean SoS | Best SoS | μ^hi checkpoint | μ^lo (full tuner) checkpoint |
+|---|---|---|---|---|---|---|
+| `fullexp5-...-full-ft_full` | FRANCE | 50 | 0.080 | 0.299 | `...-full-ft_full_best.pt` | `...-full-ft_full_full_tuner.pt` |
+| `fullexp5-...-full-ft_full_c1` | FRANCE | 20 | 0.074 | 0.240 | `...-full-ft_full_c1_best.pt` | `...-full-ft_full_c1_full_tuner.pt` |
+| `fullexp5-...-full-ft_full-3p` | FRA+ENG+GER | 50 | 0.108 | 0.160 | `...-full-ft_full-3p_best.pt` | `...-full-ft_full-3p_full_tuner.pt` |
+| `fullexp5-...-full-ft_full-d1rw1.0` | FRANCE | 14 | 0.037 | 0.204 | `...-full-ft_full-d1rw1.0_best.pt` | `...-full-ft_full-d1rw1.0_full_tuner.pt` |
+| `fullexp5-...-full-ft_full-d1rw1.0-3p` | FRA+ENG+GER | 19 | 0.106 | 0.153 | `...-full-ft_full-d1rw1.0-3p_best.pt` | `...-full-ft_full-d1rw1.0-3p_full_tuner.pt` |
+
+Training command (single power, no d1 penalty):
+```bash
+LSTM_FULL_TUNER_PATH=fairdiplomacy_external/out/stance_train/lstm_full_tuner_best.pt \
+FINE_TUNE_FULL=1 MODEL_VERSION=v5_convokit_no_AMR STAGE=5 \
+  sbatch /fs/cml-scratch/wwongkam/CICERO/cicero/sbatch_stance_train.sh
+```
+
+With d1 reward weight (−d1 added to reward signal):
+```bash
+LSTM_FULL_TUNER_PATH=fairdiplomacy_external/out/stance_train/lstm_full_tuner_best.pt \
+FINE_TUNE_FULL=1 FT_D1_REWARD_WEIGHT=1.0 MODEL_VERSION=v5_convokit_no_AMR STAGE=5 \
+  sbatch /fs/cml-scratch/wwongkam/CICERO/cicero/sbatch_stance_train.sh
+```
+
+**μ^hi + constrained decoder (μ^lo = cd2)**
+
+| Experiment | Powers | n_eps | Last-5 mean SoS | Best SoS | Checkpoint |
+|---|---|---|---|---|---|
+| `fullexp5-...-cd2` | FRANCE | 23 | 0.209 | **0.447** | `...-cd2_best.pt` |
+| `fullexp5-...-cd2_c1` | FRANCE | 23 | 0.031 | 0.431 | `...-cd2_c1_best.pt` |
+| `fullexp5-...-cd2-3p` | FRA+ENG+GER | 22 | 0.211 | 0.250 | `...-cd2-3p_best.pt` |
+
+All checkpoint paths above are under `out/stance_train/RL_v5_convokit_no_AMR/`.
+
+---
+
+## Results
+
+Results correspond to the paper **"Dip Stance RL"** (`dipRL_main.pdf`).
+
+### Stance prediction — SL and RL (Table 1 in paper)
+
+Evaluated on 5 human-annotated games. Metrics: mean absolute error between predicted and human stance labels (lower = better), and Agreement Ratio (fraction of phases where predicted and human stance shift in the same direction, higher = better).
+
+Detail CSV: `out/sl_eval/eval_v5_stage5_detail.csv`
+
+| Model | MAE ↓ | Agreement Ratio ↑ | Notes |
+|---|---|---|---|
+| FlatStance (baseline) | 0.230 ± 0.060 | 0.384 ± 0.128 | Always predicts 0.5 |
+| AvgStance (baseline) | 0.227 ± 0.052 | 0.459 ± 0.099 | Predicts running average |
+| Action-Stance (baseline) | 0.248 ± 0.021 | 0.356 ± 0.063 | Heuristic from order directions |
+| **Ours SL** (`v5_convokit_no_AMR`) | **0.112 ± 0.054** | **0.771 ± 0.109** | `out/stance_train/SL/v5_convokit_no_AMR/sl_policy.pt` |
+| **Ours RL** (`fullexp5-press-v5_convokit_no_AMR`) | **0.094 ± 0.055** | **0.821 ± 0.121** | `out/stance_train/RL_v5_convokit_no_AMR/fullexp5-press-v5_convokit_no_AMR_best.pt` |
+
+Additional RL models evaluated in `out/sl_eval/eval_v5_stage5_detail.csv`:
+
+| Model | MAE | Dir accuracy |
+|---|---|---|
+| `rl:fullexp5-press-v5_convokit_no_AMR` | 0.0866 | 0.550 |
+| `rl:fullexp5-press-v5_convokit_no_AMR-lora-ft_lora_c1_best` | 0.0858 | 0.482 |
+| `rl:fullexp5-press-v5_convokit_no_AMR-lora-ft_lora-3p_best` | 0.0966 | 0.369 |
+| `rl:fullexp5-press-v5_convokit_no_AMR-lora-ft_lora` | 0.1170 | 0.343 |
+| `rl:fullexp5-press-v5_convokit_no_AMR-fine_tune_lo-3p` | 0.0972 | 0.427 |
+| `v5_convokit_no_AMR` (SL) | 0.0916 | 0.425 |
+| `v4_cicero_text` (SL) | 0.1131 | 0.125 |
+
+Full per-RL-checkpoint CSVs are in `out/sl_eval/eval_v5_stage5_detail_*.csv`.
+
+### Bot game evaluation — cross-play SoS (Table 2 / Table 3 in paper)
+
+Bot game results from `run_bots.py`, evaluated as one focal agent (FRANCE) against six copies of an opponent population for 3 games, 15 phases. SoS share reported (1/7 ≈ 14.3% is equilibrium).
+
+**Group evaluation against increasing-strength populations** (`out/`)
+
+| Agent | vs P_weak (Random) | Result file |
+|---|---|---|
+| Random | 0.213 | `out/group_eval_random.json` |
+| Diplodocus | 0.569 | `out/group_eval_diplodocus_high.json` |
+| Cicero (no-press) | 0.627 | `out/group_eval_cicero_nopress.json` |
+| lstm_lora (ours, no-press) | **0.662** | `out/lstm_lora_group.json` |
+| SearchBot | 0.794 | `out/group_eval_searchbot.json` |
+
+> These are preliminary results (3 games, weak population only). Full Table 2 (medium + strong populations, press regime) is pending — run via `sbatch scripts/sbatch_baseline_bots.sh --run-type group --press --focal lstm_lora`.
+
+**Head-to-head SoS matrix** (`out/sos_matrix.json`, `out/lstm_lora_h2h.json`)
+
+Full pairwise matrix across agent kinds — corresponds to Table 3 in the paper. `out/lstm_lora_h2h.json` reports lstm_lora focal vs all opponent types.
+
+### RL training curves
+
+Per-episode mean SoS is logged to `out/stance_train/RL_v5_convokit_no_AMR/<exp_name>.json` under the `episodes[*].final_score_mean` field. Key runs:
+
+| Run | Episodes | Best episode SoS |
+|---|---|---|
+| `fullexp5-press-v5_convokit_no_AMR` (μ^hi only) | 50 | 0.494 |
+| `fullexp5-...-lora-ft_lora` (LoRA μ^lo) | 44 | 0.507 |
+| `fullexp5-...-cd2` (constrained decoder) | 23 | 0.447 |
+| `fullexp5-...-lstm_ft` (CiceroLSTMTuner μ^lo) | 22 | 0.407 |
+| `fullexp5-...-full-ft_full` (CiceroFullTuner μ^lo) | 50 | 0.299 |
+| `fullexp5-...-fine_tune_lo` (MLP reranker) | 21 | 0.260 |

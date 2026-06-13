@@ -210,6 +210,60 @@ def make_lstm_lora_bot(
     )
 
 
+# ---------------------------------------------------------------------------
+# LSTM full-tuner bot
+# ---------------------------------------------------------------------------
+
+_DEFAULT_FULL_TUNER_PATH = (
+    "/diplomacy_cicero/fairdiplomacy_external"
+    "/out/stance_train/RL_v5_convokit_no_AMR"
+    "/fullexp5-press-v5_convokit_no_AMR-full-ft_full_full_tuner.pt"
+)
+
+# Cache (use_press, full_tuner_path) → (cicero_agent, wrapper, full_tuner)
+_FULL_TUNER_COMPONENT_CACHE: Dict[Tuple[bool, str], Any] = {}
+
+
+def _load_full_tuner_components(full_tuner_path: str, use_press: bool):
+    """Load and cache Cicero agent + wrapper + CiceroFullTuner for inference."""
+    cache_key = (use_press, full_tuner_path)
+    if cache_key in _FULL_TUNER_COMPONENT_CACHE:
+        return _FULL_TUNER_COMPONENT_CACHE[cache_key]
+
+    from cicero_lora import load_full_tuner
+
+    kind = "cicero" if use_press else "cicero_nopress"
+    cicero_agent = load_agent(kind)
+    wrapper = cicero_agent.base_strategy_model_rollouts.base_strategy_model
+    full_tuner = load_full_tuner(wrapper, full_tuner_path)
+    full_tuner.eval()
+    logger.info("Loaded LSTM full tuner from %s (use_press=%s)", full_tuner_path, use_press)
+
+    _FULL_TUNER_COMPONENT_CACHE[cache_key] = (cicero_agent, wrapper, full_tuner)
+    return _FULL_TUNER_COMPONENT_CACHE[cache_key]
+
+
+def make_lstm_full_tuner_bot(
+    power_name: str,
+    full_tuner_path: str = _DEFAULT_FULL_TUNER_PATH,
+    use_press: bool = False,
+    default_stance: Optional[Dict[str, float]] = None,
+    **_,
+) -> Any:
+    """Return a CiceroFullTunerBot for *power_name*, sharing cached model components."""
+    from cicero_baseline_bots import CiceroFullTunerBot
+
+    cicero_agent, wrapper, full_tuner = _load_full_tuner_components(full_tuner_path, use_press)
+    return CiceroFullTunerBot(
+        power_name=power_name,
+        cicero_agent=cicero_agent,
+        full_tuner_wrapper=wrapper,
+        full_tuner=full_tuner,
+        default_stance=default_stance,
+        use_press=use_press,
+    )
+
+
 # Bot-wrapper kinds: need per-power instantiation and use choose_orders() interface.
 # Callables must accept (power_name, **kwargs) so that run_group_eval can forward
 # use_press=True to the stance bots.  RandomBot has no press variant, so its lambda
@@ -219,6 +273,7 @@ _BOT_MAKERS: Dict[str, Any] = {
     "stance_penalty": make_stance_penalty_bot,
     "static_ally":    make_static_ally_bot,
     "lstm_lora":      make_lstm_lora_bot,
+    "lstm_ft":        make_lstm_full_tuner_bot,
 }
 
 
